@@ -1,6 +1,6 @@
 # Hi, I'm Isaiah 👋
  
-Computer science student at the **University of Washington Bothell** (B.S. expected March 2027, minor in Data Science). I build full-stack and serverless apps on AWS, and desktop tools in Python.
+Computer science student at the **University of Washington Bothell** (B.S. expected March 2027, minor in Data Science). I have experience building full-stack and serverless apps on AWS, and desktop tools in Python.
  
 🔭 Open to new-grad and internship software engineering roles  
 🌐 Portfolio: [isaiah7123.github.io](https://isaiah7123.github.io)  
